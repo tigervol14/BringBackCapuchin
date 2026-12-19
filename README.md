@@ -1,3 +1,5 @@
+[BringBackCapuchin_Hero.png]
+
 # Bring Back Capuchin!
 Bring back capuchin is a mod made by Tigervol14, attemping to revive capuchin and keep it updated
 
